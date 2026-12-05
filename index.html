@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>やっちゃん討伐ゲーム</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <header>
+      <h1>やっちゃん討伐ゲーム</h1>
+      <div class="stats">
+        <span>討伐数 <strong id="kills">0</strong></span>
+        <span>コイン <strong id="coins">0</strong></span>
+        <button id="reset" type="button" aria-label="ゲームをリセット">リセット</button>
+      </div>
+    </header>
+
+    <section class="battlefield" aria-label="バトルエリア">
+      <div class="enemy-name">架空キャラ：やっちゃん</div>
+      <button id="enemy" class="enemy" type="button" aria-label="やっちゃんをタップ">やっちゃん</button>
+      <div class="health-row">
+        <div class="health-track"><div id="healthBar" class="health-bar"></div></div>
+        <div id="healthText">100 / 100</div>
+      </div>
+      <div id="combo" class="combo"></div>
+    </section>
+
+    <section class="shop" aria-label="強化ショップ">
+      <h2>強化</h2>
+      <button id="powerUpgrade" class="upgrade" type="button">
+        <span>タップ威力</span>
+        <span id="powerLevel">Lv. 1</span>
+        <span id="powerCost">10 コイン</span>
+      </button>
+      <button id="autoUpgrade" class="upgrade" type="button">
+        <span>自動攻撃</span>
+        <span id="autoLevel">Lv. 0</span>
+        <span id="autoCost">25 コイン</span>
+      </button>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
